@@ -15,7 +15,7 @@ require (
 
 require (
 	github.com/abemedia/fasthttpfs v0.0.0-20220405193636-731805b0c723 // indirect
-	github.com/klauspost/compress v1.20.0 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/molecule-man/go-brrr v1.0.1 // indirect
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
 	github.com/vmihailenco/tagparser/v2 v2.0.0 // indirect
